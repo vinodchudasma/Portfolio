@@ -781,10 +781,10 @@ button.mixitup-control-active {
 .portfolio-img {
   position: relative;
   width: 100%;
-  height: 240px;
+  aspect-ratio: 1024 / 450;
   overflow: hidden;
   border-bottom: 1px solid var(--border-subtle);
-  background: #0b0f19;
+  background: #0a0e18;
 }
 
 .portfolio-img .img-fallback {
@@ -812,8 +812,8 @@ button.mixitup-control-active {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: top;
+  object-fit: contain;
+  object-position: center;
   transition: transform 0.45s ease;
 }
 
@@ -828,7 +828,7 @@ button.mixitup-control-active {
 }
 
 .portfolio-box:hover .portfolio-img img {
-  transform: scale(1.07);
+  transform: scale(1.03);
 }
 
 .portfolio-content {
