@@ -180,5 +180,5 @@ if (typeof ScrollReveal !== "undefined") {
     ScrollReveal().reveal('.hero-info,.main-text,.proposal,.heading', { origin: "top" });
     ScrollReveal().reveal('.fillter-buttons,.contact-info', { origin: "left" });
     ScrollReveal().reveal('.about-content,.skills', { origin: "right" });
-    ScrollReveal().reveal('.allServices,.portfolio-gallery,footer,.hero-card', { origin: "bottom" });
+    ScrollReveal().reveal('.allServices,.portfolio-gallery,footer', { origin: "bottom" });
 }
