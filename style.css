@@ -1063,6 +1063,11 @@ button.mixitup-control-active {
   line-height: 1.5;
 }
 
+.project-points li strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
 .project-points li::before {
   content: "";
   position: absolute;
